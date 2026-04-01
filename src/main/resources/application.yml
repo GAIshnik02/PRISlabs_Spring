@@ -1,0 +1,13 @@
+spring:
+    application:
+        name: PRISlabs
+
+    datasource:
+      url: jdbc:postgresql://localhost:5432/ecoguardian
+      username: postgres
+      password: postgres
+
+    jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
